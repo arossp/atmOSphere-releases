@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>AtmOSphere</title>
         <item>
+            <title>0.9.7</title>
+            <pubDate>Tue, 01 Dec 2026 11:56:11 -0700</pubDate>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body><h1>atmOSphere 0.9.7</h1><ul><li>Catch Up brings new articles and replies to conversations you’ve kept warm into one place. Open something to read and come back to find your place and see what arrived while you were away.</li><li>Focus keeps your saved articles and conversations together. On accounts that support Spaces, you can choose to sync individual conversation links privately across Macs.</li><li>Read an author’s posts together in Thread and switch to Replies for the rest of the conversation. Large conversations stay responsive when you open the repost and quote menu.</li><li>Profiles and posts hide follower, following, like, and repost totals. You can still browse the people you follow, like and repost, and view quote posts where supported.</li><li>The sidebar is more compact, with aligned icons and labels.</li></ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.7/atmOSphere-update.zip" length="97543585" type="application/octet-stream" sparkle:edSignature="bZ+VPfo07T3Y0fR+RCd14sSo4nXJ4UltgTkpsv7EAQ1ORIqdANx+2p/FNeTSaXyX+78qXAUoGIZMwnf6/6xTAg=="/>
+        </item>
+        <item>
             <title>0.9.5</title>
             <pubDate>Mon, 16 Nov 2026 07:57:18 -0700</pubDate>
             <sparkle:version>68</sparkle:version>
@@ -123,6 +133,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: G8ooZl+M/OZk2Zs8qKFAAW8xbEYv4jQY9EEVzUryRmjPMyC9fyAZGdwVnLtA/lusTnNmCSUA8R+C+deHRpxtAA==
-length: 14410
+edSignature: Y51jQplrbGTD+4UlcUYxu/jY9hZmJad3RdIR9dOvWv72wqi3H4Qm34dLDYXrxBcgxnDKG5ND3KAFmT/s+BeOCg==
+length: 15944
 -->
