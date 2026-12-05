@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>AtmOSphere</title>
         <item>
+            <title>0.9.8</title>
+            <pubDate>Fri, 04 Dec 2026 19:42:46 -0700</pubDate>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body><h1>atmOSphere 0.9.8</h1><ul><li>Catch Up and Focus display readable publication names instead of raw <code>at://</code> addresses and show Leaflet article previews more reliably.</li><li>Notification previews respect moderation and withholding rules so hidden post text does not appear in previews.</li><li>Switching accounts or signing out during background refreshes no longer lets stale feeds, messages, notifications, or private Focus updates overwrite the active account.</li><li>Draft saving while composing posts and direct messages is smoother, and long sessions keep local caches bounded.</li><li>Background networking reuses pooled connections with tighter request and content-type validation.</li></ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.8/atmOSphere-update.zip" length="97587275" type="application/octet-stream" sparkle:edSignature="CRcJCYRIZjfUCU0gdnSfX+GG4wNCgz1qGFnh/FLyY+JCJ2YdrSpxT1T9i6zg5Yex9wmMQXxhnnfe3EkFTK6lAg=="/>
+        </item>
+        <item>
             <title>0.9.7</title>
             <pubDate>Tue, 01 Dec 2026 11:56:11 -0700</pubDate>
             <sparkle:version>72</sparkle:version>
@@ -29,15 +39,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 </ul>
 ]]></description>
             <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.5/atmOSphere-update.zip" length="97085467" type="application/octet-stream" sparkle:edSignature="+QG1Ek08yk2RXYNQ3270NXgy9PXCqeoCuZUwu73PxUQOMhRKtrFwPss9dfKYmmlRMzVTWeI9SPVdHt3rt1eFCQ=="/>
-        </item>
-        <item>
-            <title>0.9.4</title>
-            <pubDate>Sun, 15 Nov 2026 07:43:09 -0700</pubDate>
-            <sparkle:version>67</sparkle:version>
-            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body><h1>atmOSphere 0.9.4</h1><p>Thread navigation, message links, Preferences typography, and Intel Mac support.</p><ul><li>Thread progress such as 1/8 appears on ordinary and quoted posts when thread-position information is available. Click it to open the conversation from its beginning; within that thread, the counter is informational.</li><li>Quoted posts have an explicit Open thread action across feeds, notifications, saved conversations, and shared messages. Thread navigation loads beyond the short preview, with a browser continuation for very long threads.</li><li>Direct-message links recover their complete destinations, remain clickable when Bluesky supplies shortened labels, and wrap across lines.</li><li>Preferences uses Quattro throughout its labels, text, buttons, and native controls; the theme preview still shows the selected theme fonts.</li><li>The app now runs on Intel and Apple Silicon Macs with macOS 15 or later. This includes the Intel runtime startup correction verified by the external tester.</li><li>If the account engine stops, its message now includes an exit code or signal to help diagnosis without exposing account information.</li></ul></body></html>]]></description>
-            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.4/atmOSphere-update.zip" length="96986668" type="application/octet-stream" sparkle:edSignature="YJbU9WGGsO9UUS7shoSps45T/MG49mxzOJShAfPRug/oXSb/ymoWv2wK0VgvaIwhgZGQkTXMWxa2cF0jXUgjAg=="/>
         </item>
         <item>
             <title>0.9.3</title>
@@ -81,58 +82,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 </description>
             <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.1/atmOSphere-update.zip" length="50027121" type="application/octet-stream" sparkle:edSignature="z+CHigxqqf/66P4bJEJaI5w/jJEv6NFYC8xdodwpAVCPA6hzBCgprcWyq48P4rf3+kJdGQmbpoOiPtYUT4vpBw=="/>
         </item>
-        <item>
-            <title>0.9.0</title>
-            <pubDate>Wed, 11 Nov 2026 14:58:17 -0700</pubDate>
-            <sparkle:version>62</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description>&lt;p&gt;Okay, this is a big one.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;A Desk of your own&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;I started building atmOSphere because I wanted a Mac app that remembered where I’d left off in Bluesky and let me read the blogs I follow. But I also wanted somewhere to keep the conversations I cared about, so I could come back to them without having to find them again in a moving feed.&lt;/p&gt;
-&lt;p&gt;This update introduces &lt;strong&gt;Desk&lt;/strong&gt;, and organizes atmOSphere around three places: your Desk, your Room, and the World outside your window.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Desk → Focus&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Your Desk is where you put what you want to give your attention to.&lt;/p&gt;
-&lt;p&gt;Save an article from Publications, or save a Bluesky conversation using the little desk icon in its conversation view. You can also save a conversation directly from Notifications. Saving a reply follows that branch of the discussion, so you can keep up with one exchange without following every other reply to the original post.&lt;/p&gt;
-&lt;p&gt;For saved articles, Desk looks for related Bluesky discussions and shows them beside the article. It explains why each thread is there: linked by the publisher, linking to the article, or added by you. Where supported, the publication’s own comments appear separately from Bluesky threads.&lt;/p&gt;
-&lt;p&gt;If Desk misses a conversation, you can attach it yourself. Open the conversation, choose the attach-to-Desk icon, and type to find the saved item it belongs with.&lt;/p&gt;
-&lt;p&gt;When you return, new replies are highlighted. You can jump to the next new reply, respond without leaving the app, and explicitly mark the discussion seen when you’re caught up. Rename saved items to something meaningful to you, give them topics, and filter your Desk by those topics.&lt;/p&gt;
-&lt;p&gt;Your Desk is for what matters to you right now. When a conversation has run its course, &lt;strong&gt;Remove from Desk&lt;/strong&gt; is right there.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Room → Chill&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Your Room holds the people, publications, and feeds you choose to follow. This is where you catch up with friends, read articles, and wander through familiar feeds.&lt;/p&gt;
-&lt;p&gt;Following still remembers your place. Publications still keeps track of unread articles. The Room home screen brings previews of those sources together, with the full views a click away.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;World → Explore&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;World is where you look outward. Search Bluesky for posts and people, and add feeds you want to explore. You can keep those discovery feeds separate from the familiar sources in your Room.&lt;/p&gt;
-&lt;p&gt;A short tour introduces the new layout when you first open this update. You can reopen it anytime from Help.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Other improvements and fixes&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Clearer notification labels and short previews of the posts being replied to.&lt;/li&gt;&lt;li&gt;Fixed notification conversation links that could return to the feed without opening the discussion.&lt;/li&gt;&lt;li&gt;More compact, side-by-side layouts for posts with multiple images.&lt;/li&gt;&lt;li&gt;Fixed images and text overflowing narrow conversation panes.&lt;/li&gt;&lt;li&gt;Expanded article rendering for pckt and Offprint, plus click-to-load HTML figures in Leaflet articles.&lt;/li&gt;&lt;li&gt;More consistent sidebar hover feedback and text cursors that match your theme.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;Your saved Desk items, topics, and Desk reading history stay on this Mac for now.&lt;/p&gt;
-&lt;p&gt;Thanks for trying atmOSphere and sending feedback. I’m looking forward to seeing what you put on your Desk.&lt;/p&gt;
-</description>
-            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.0/atmOSphere.zip" length="50018578" type="application/octet-stream" sparkle:edSignature="8PDPM0HWjBf4M38h3NHOVPS0pqyQR+F1szepg61s7LSy9IdTX8XV/zAVoAjKtNTtDgCulN3eJYGZSgGbM/xeCQ=="/>
-        </item>
-        <item>
-            <title>0.8.35</title>
-            <pubDate>Wed, 11 Nov 2026 08:00:03 -0700</pubDate>
-            <link>https://www.aaronrosspowell.com/atmosphere</link>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>0.8.35</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description>&lt;h2&gt;atmOSphere 0.8.35&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Leaflet articles now show figures and supported video embeds in their original order.&lt;/li&gt;
-&lt;li&gt;Click article images to enlarge them. Image space is reserved while loading to keep the text steady.&lt;/li&gt;
-&lt;li&gt;YouTube and Vimeo videos load when clicked. Other embedded content has a link to open it in your browser.&lt;/li&gt;
-&lt;li&gt;Previously cached articles refresh automatically to pick up their missing media.&lt;/li&gt;
-&lt;li&gt;Includes the recent themed icons, GIF layout, notification, and engagement-control fixes.&lt;/li&gt;
-&lt;/ul&gt;</description>
-            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.8.35/atmOSphere.zip" length="49444645" type="application/octet-stream" sparkle:edSignature="ngudkFTMjrZGCGuI3k46vNzdhFJkPvD/MnOHuy31XdqxIJxpyL8KWCIR6eyO4Z6BL27r0+ggncZ2LTRE2E0NBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Y51jQplrbGTD+4UlcUYxu/jY9hZmJad3RdIR9dOvWv72wqi3H4Qm34dLDYXrxBcgxnDKG5ND3KAFmT/s+BeOCg==
-length: 15944
+edSignature: lGge1O0aShjFMZin8ePKn2Cuxq0eh8Ohsk98aseY/JgUZQB5EcObZvGrq0TZ6/cTb3tO0WjXczyAJsRS+VIAAg==
+length: 9470
 -->
