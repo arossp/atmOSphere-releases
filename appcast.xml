@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>AtmOSphere</title>
         <item>
+            <title>0.10.0</title>
+            <pubDate>Tue, 08 Dec 2026 13:43:09 -0700</pubDate>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body><h1>atmOSphere 0.10.0</h1><ul><li><strong>Conversations workspace (⌘⇧C):</strong> Active multi-person Bluesky threads grouped across Close, Extended, and Wider views, with loud-thread damping, optional on-device summaries, and joining cues.</li><li><strong>Wireframe redesign &amp; keyboard parity:</strong> Renegade palette, ⌘\ channels sidebar toggle, clickable <code>[ ESC ]</code> close control on the Conversation pane, standalone Search (⌘⇧F), clearer Chat and Notifications icons, and native macOS Preferences and Theme Editor windows.</li><li><strong>Reply controls in the composer:</strong> Choose <em>Who can reply</em> (Anyone, People you follow, or Mentioned only) when publishing new posts.</li><li><strong>Private cross-device sync via Spaces:</strong> Composer drafts, Focus saves, publication read status, and Following reading position now sync privately across Macs on accounts whose server supports Spaces, with unified permission setup.</li><li><strong>Reading &amp; Catch Up improvements:</strong> Tighter single-post reading width in Social feeds, Spacebar reading directly from the Publications list, media on linked Focus threads, refreshed upgrade tour, and fixes for false Catch Up load errors.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.10.0/atmOSphere-update.zip" length="99324518" type="application/octet-stream" sparkle:edSignature="6Gv5xrXOH20Wwd8cU4tFteaPAJNh+b8WDUgEqrJPNOiccoRQ//R/RO/5zV6fSSJMIEE91HX+ttomYIzJVsU3DA=="/>
+        </item>
+        <item>
             <title>0.9.8</title>
             <pubDate>Fri, 04 Dec 2026 19:42:46 -0700</pubDate>
             <sparkle:version>73</sparkle:version>
@@ -24,21 +33,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description><![CDATA[<html><body><h1>atmOSphere 0.9.7</h1><ul><li>Catch Up brings new articles and replies to conversations you’ve kept warm into one place. Open something to read and come back to find your place and see what arrived while you were away.</li><li>Focus keeps your saved articles and conversations together. On accounts that support Spaces, you can choose to sync individual conversation links privately across Macs.</li><li>Read an author’s posts together in Thread and switch to Replies for the rest of the conversation. Large conversations stay responsive when you open the repost and quote menu.</li><li>Profiles and posts hide follower, following, like, and repost totals. You can still browse the people you follow, like and repost, and view quote posts where supported.</li><li>The sidebar is more compact, with aligned icons and labels.</li></ul></body></html>
 ]]></description>
             <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.7/atmOSphere-update.zip" length="97543585" type="application/octet-stream" sparkle:edSignature="bZ+VPfo07T3Y0fR+RCd14sSo4nXJ4UltgTkpsv7EAQ1ORIqdANx+2p/FNeTSaXyX+78qXAUoGIZMwnf6/6xTAg=="/>
-        </item>
-        <item>
-            <title>0.9.5</title>
-            <pubDate>Mon, 16 Nov 2026 07:57:18 -0700</pubDate>
-            <sparkle:version>68</sparkle:version>
-            <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-<li>Fixed Following getting stuck on older posts after a long gap. Newer posts now appear while catch-up continues, with your reading position preserved.</li>
-<li>Missing sections of a feed are clearly marked, with a Continue loading button to fill the gap.</li>
-<li>When older posts fail to load, Try again appears in the feed so you can retry without refreshing everything.</li>
-<li>Supported custom feeds now show a compact [Feed Name] Settings link beside the feed label in place of the pinned settings post.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.5/atmOSphere-update.zip" length="97085467" type="application/octet-stream" sparkle:edSignature="+QG1Ek08yk2RXYNQ3270NXgy9PXCqeoCuZUwu73PxUQOMhRKtrFwPss9dfKYmmlRMzVTWeI9SPVdHt3rt1eFCQ=="/>
         </item>
         <item>
             <title>0.9.3</title>
@@ -85,6 +79,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: lGge1O0aShjFMZin8ePKn2Cuxq0eh8Ohsk98aseY/JgUZQB5EcObZvGrq0TZ6/cTb3tO0WjXczyAJsRS+VIAAg==
-length: 9470
+edSignature: 1kLxWOAfeYFJAZW0AjfhQZqSlA/EcygrffDUvHYGgmoh0ZlsdDV8g8w+Gs46+d3kJaaV40UrqDsAcg0Gku5GBA==
+length: 10210
 -->
