@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>AtmOSphere</title>
         <item>
+            <title>0.10.1</title>
+            <pubDate>Wed, 09 Dec 2026 07:23:15 -0700</pubDate>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body><h1>atmOSphere 0.10.1</h1><ul><li><strong>Responsive post composer typing:</strong> Eliminated typing lag in the post composer by isolating draft edits from full-window updates, throttling scrollbar theme refreshes, debouncing remote link length checks, deferring draft encoding, caching attached image thumbnails, and stabilizing link-preview detection.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.10.1/atmOSphere-update.zip" length="99351631" type="application/octet-stream" sparkle:edSignature="9NOgbfsywrzvVnPEIPiTZCvTcb1Lz8AX2Mw2jSkHGfD+1cAX67B6DTbg+InGztx6L0bioOgjxZEQ0z2IJ3A0Ag=="/>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Tue, 08 Dec 2026 13:43:09 -0700</pubDate>
             <sparkle:version>74</sparkle:version>
@@ -23,16 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description><![CDATA[<html><body><h1>atmOSphere 0.9.8</h1><ul><li>Catch Up and Focus display readable publication names instead of raw <code>at://</code> addresses and show Leaflet article previews more reliably.</li><li>Notification previews respect moderation and withholding rules so hidden post text does not appear in previews.</li><li>Switching accounts or signing out during background refreshes no longer lets stale feeds, messages, notifications, or private Focus updates overwrite the active account.</li><li>Draft saving while composing posts and direct messages is smoother, and long sessions keep local caches bounded.</li><li>Background networking reuses pooled connections with tighter request and content-type validation.</li></ul></body></html>
 ]]></description>
             <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.8/atmOSphere-update.zip" length="97587275" type="application/octet-stream" sparkle:edSignature="CRcJCYRIZjfUCU0gdnSfX+GG4wNCgz1qGFnh/FLyY+JCJ2YdrSpxT1T9i6zg5Yex9wmMQXxhnnfe3EkFTK6lAg=="/>
-        </item>
-        <item>
-            <title>0.9.7</title>
-            <pubDate>Tue, 01 Dec 2026 11:56:11 -0700</pubDate>
-            <sparkle:version>72</sparkle:version>
-            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body><h1>atmOSphere 0.9.7</h1><ul><li>Catch Up brings new articles and replies to conversations you’ve kept warm into one place. Open something to read and come back to find your place and see what arrived while you were away.</li><li>Focus keeps your saved articles and conversations together. On accounts that support Spaces, you can choose to sync individual conversation links privately across Macs.</li><li>Read an author’s posts together in Thread and switch to Replies for the rest of the conversation. Large conversations stay responsive when you open the repost and quote menu.</li><li>Profiles and posts hide follower, following, like, and repost totals. You can still browse the people you follow, like and repost, and view quote posts where supported.</li><li>The sidebar is more compact, with aligned icons and labels.</li></ul></body></html>
-]]></description>
-            <enclosure url="https://github.com/arossp/atmOSphere-releases/releases/download/v0.9.7/atmOSphere-update.zip" length="97543585" type="application/octet-stream" sparkle:edSignature="bZ+VPfo07T3Y0fR+RCd14sSo4nXJ4UltgTkpsv7EAQ1ORIqdANx+2p/FNeTSaXyX+78qXAUoGIZMwnf6/6xTAg=="/>
         </item>
         <item>
             <title>0.9.3</title>
@@ -79,6 +78,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1kLxWOAfeYFJAZW0AjfhQZqSlA/EcygrffDUvHYGgmoh0ZlsdDV8g8w+Gs46+d3kJaaV40UrqDsAcg0Gku5GBA==
-length: 10210
+edSignature: AbpCNnqBi5fzaFKyEZWmI2q+b50awh+zTNAhrtq/xyhfFwD+ql78CEYK8pbZDpaIbbRFzROcZ5tRZWYq6Th0CA==
+length: 9736
 -->
